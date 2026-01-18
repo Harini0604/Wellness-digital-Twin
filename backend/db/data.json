@@ -1,0 +1,86 @@
+{
+  "users": [
+    {
+      "username": "testuser_manual",
+      "password": "$2b$10$fuLmke9JI/E9M08KJNRfpOrvnsw4KTk.SIV9i14k64l3pfCA7dxt2"
+    },
+    {
+      "username": "testuser",
+      "password": "$2b$10$qx1wmQRBba.fE3wWTi6Tx.sVUQJCIOHYo30ah59Qj4SFPTPKoU.1S"
+    },
+    {
+      "username": "Nivaas",
+      "password": "$2b$10$EffciEFa0S3hyzGxfOJn8ukHh/6oIPhTOcy3fV2aq4BD8ckJz3i/q"
+    },
+    {
+      "username": "LuckyUser",
+      "password": "$2b$10$1icaZU1MDOHeWJQECIgPtehN9D4sIPmXdWQV0/.rtdjxM6TGQ6nx6"
+    },
+    {
+      "username": "VerificationUser",
+      "password": "$2b$10$pyPB5n0hPjFszqqUU6fzl.In6tqzOaI0qXXkFA8HXzqfevqh9Yhqa"
+    },
+    {
+      "username": " Nivaas",
+      "password": "$2b$10$TPU0TZZFdgEubKdb3LfUMOhOGLbMZozpFiwNYwDcVJLCQmXU.oRuy"
+    }
+  ],
+  "profile": {
+    "name": "Alex",
+    "age": 32,
+    "weight": 72,
+    "height": 175,
+    "goal": "general_wellness"
+  },
+  "metrics": {
+    "steps": 9000,
+    "heartRate": 72,
+    "hydration": 5,
+    "sleepHours": 6.5,
+    "stressLevel": 6
+  },
+  "weeklyData": [
+    {
+      "day": "Mon",
+      "steps": 7200,
+      "sleepHours": 7,
+      "stressLevel": 4
+    },
+    {
+      "day": "Tue",
+      "steps": 8500,
+      "sleepHours": 6.5,
+      "stressLevel": 5
+    },
+    {
+      "day": "Wed",
+      "steps": 5400,
+      "sleepHours": 5.5,
+      "stressLevel": 7
+    },
+    {
+      "day": "Thu",
+      "steps": 9100,
+      "sleepHours": 7.5,
+      "stressLevel": 3
+    },
+    {
+      "day": "Fri",
+      "steps": 6200,
+      "sleepHours": 6,
+      "stressLevel": 6
+    },
+    {
+      "day": "Sat",
+      "steps": 10500,
+      "sleepHours": 8,
+      "stressLevel": 2
+    },
+    {
+      "day": "Sun",
+      "steps": 4300,
+      "sleepHours": 8.5,
+      "stressLevel": 2
+    }
+  ]
+}
